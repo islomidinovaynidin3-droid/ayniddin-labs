@@ -1,51 +1,152 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ayniddin Labs | AI for Small Businesses</title>
+<meta name="description" content="AYNIDDIN LABS — Independent Global AI Innovation Project. Building intelligent solutions for businesses and people.">
+<title>AYNIDDIN LABS | Global AI Innovation</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#08111f;color:white}
-header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:25px;font-weight:bold;color:#53d8ff}
-.hero{text-align:center;padding:90px 20px}
-h1{font-size:48px}
-p{color:#b9c7d8;line-height:1.7}
-button{background:#53d8ff;color:#07111e;border:0;padding:15px 25px;border-radius:8px;font-weight:bold}
-section{padding:35px 8%;text-align:center}
-.card{background:#14243a;padding:25px;margin:15px auto;border-radius:12px;max-width:650px}
-footer{text-align:center;padding:30px;color:#9aabc0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:#080d19;
+color:#f5f7ff;
+font-family:Arial,sans-serif;
+line-height:1.7
+}
+header{
+padding:24px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #202b40;
+flex-wrap:wrap
+}
+.logo{font-size:23px;font-weight:bold;color:#65a5ff}
+nav a{color:#c4cee0;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{
+text-align:center;
+padding:110px 20px 90px;
+background:radial-gradient(ellipse at top,#142b50,#080d19 70%)
+}
+.tag{color:#65a5ff;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.15;margin:25px 0}
+.hero p{max-width:680px;margin:20px auto;color:#bac6d9;font-size:18px}
+.btn{
+display:inline-block;
+background:#2868ed;
+color:white;
+padding:14px 28px;
+border-radius:9px;
+text-decoration:none;
+margin:15px 5px;
+font-weight:bold
+}
+.btn2{border:1px solid #52709d;background:transparent}
+section{padding:75px 8%;text-align:center}
+h2{font-size:34px}
+.sub{color:#aab7cc;max-width:700px;margin:0 auto 35px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{
+background:#111d31;
+border:1px solid #263955;
+border-radius:14px;
+padding:27px;
+text-align:left
+}
+.card h3{color:#75adff}
+.card p{color:#b4c1d4}
+.number{color:#66a5ff;font-size:25px}
+.contact{background:#101c30}
+footer{text-align:center;padding:30px;color:#8291aa;border-top:1px solid #263955}
+a{transition:.2s}
+a:hover{opacity:.8}
+@media(max-width:600px){
+header{justify-content:center;gap:15px}
+nav a{margin:0 5px}
+section{padding:55px 6%}
+}
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo">AYNIDDIN LABS</div>
-<div>Independent AI Project</div>
+<nav>
+<a href="#vision">Vision</a>
+<a href="#projects">Projects</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
+
 <div class="hero">
-<h1>AI That Helps Businesses Grow</h1>
-<p>We are building a multilingual AI assistant to help small businesses communicate with customers, understand requests and prepare service quotations.</p>
-<button onclick="document.getElementById('contact').scrollIntoView()">Contact the Founder</button>
+<div class="tag">INDEPENDENT GLOBAL AI INNOVATION PROJECT</div>
+<h1>Ideas Without<br> Borders.</h1>
+<p>Building intelligent technology, connecting people and creating new possibilities for businesses around the world.</p>
+<a class="btn" href="#projects">Explore Our Vision</a>
+<a class="btn btn2" href="#contact">Contact Founder</a>
 </div>
-<section>
+
+<section id="vision">
+<h2>Our Vision</h2>
+<p class="sub">We believe artificial intelligence can make knowledge, innovation and opportunity accessible to everyone.</p>
+<div class="grid">
 <div class="card">
-<h2>Multilingual Communication</h2>
-<p>Helping businesses understand customers across different languages.</p>
+<div class="number">01</div>
+<h3>Global Intelligence</h3>
+<p>Exploring multilingual AI solutions that connect people across languages and borders.</p>
 </div>
 <div class="card">
-<h2>Smart Customer Support</h2>
-<p>Organizing customer questions and service requests.</p>
+<div class="number">02</div>
+<h3>Business Innovation</h3>
+<p>Developing ideas for smarter business operations and digital transformation.</p>
 </div>
 <div class="card">
-<h2>Quotation Assistance</h2>
-<p>Helping prepare clear service estimates for customers.</p>
+<div class="number">03</div>
+<h3>Human Connection</h3>
+<p>Building technology that helps people communicate, collaborate and grow.</p>
+</div>
 </div>
 </section>
-<section id="contact">
+
+<section id="projects">
+<h2>Innovation Projects</h2>
+<p class="sub">Our independent research and development directions.</p>
+<div class="grid">
+<div class="card">
+<h3>AI Assistant</h3>
+<p>Exploring intelligent multilingual assistant technology.</p>
+</div>
+<div class="card">
+<h3>Smart Business AI</h3>
+<p>Researching AI-powered tools for customer support and business workflows.</p>
+</div>
+<div class="card">
+<h3>Global AI Network</h3>
+<p>A vision for connecting innovators, researchers and technology partners worldwide.</p>
+</div>
+</div>
+</section>
+
+<section id="about">
 <h2>About the Founder</h2>
-<p>Created by Ayniddin Islomidinov</p>
-<p>Contact: islomidinovaynidin13@gmail.com</p>
+<p class="sub">AYNIDDIN LABS is an independent technology initiative founded by Ayniddin Islomiddinov, focused on exploring global AI innovation and future technology.</p>
 </section>
-<footer>© 2026 Ayniddin Labs — Independent Project</footer>
+
+<section id="contact" class="contact">
+<h2>Let's Build the Future Together</h2>
+<p class="sub">We welcome researchers, developers, companies and global technology partners.</p>
+<a class="btn" href="mailto:islomidinovaynidin13@gmail.com?subject=AYNIDDIN%20LABS%20Partnership">Contact Founder</a>
+</section>
+
+<footer>
+<p>© 2026 AYNIDDIN LABS</p>
+<p>Ideas Without Borders | Independent AI Innovation Project</p>
+</footer>
+
 </body>
 </html>
