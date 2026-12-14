@@ -148,5 +148,93 @@ section{padding:55px 6%}
 <p>Ideas Without Borders | Independent AI Innovation Project</p>
 </footer>
 
+
+<!-- AYNIDDIN AI CHAT -->
+<style>
+#aiButton {
+  position:fixed;
+  bottom:25px;
+  right:20px;
+  background:#2868ed;
+  color:white;
+  border:0;
+  border-radius:50px;
+  padding:16px 23px;
+  font-size:17px;
+  z-index:9999;
+}
+#aiChat {
+  display:none;
+  position:fixed;
+  bottom:90px;
+  right:15px;
+  width:calc(100% - 30px);
+  max-width:360px;
+  height:430px;
+  background:#111d31;
+  border:1px solid #52709d;
+  border-radius:18px;
+  z-index:9999;
+  padding:16px;
+  box-sizing:border-box;
+  color:white;
+}
+#aiMessages {
+  height:310px;
+  overflow:auto;
+  margin:15px 0;
+  font-size:15px;
+}
+#aiInput {
+  width:70%;
+  padding:12px;
+  border-radius:8px;
+  border:0;
+}
+#aiSend {
+  padding:12px;
+  background:#2868ed;
+  color:white;
+  border:0;
+  border-radius:8px;
+}
+</style>
+
+<button id="aiButton" onclick="toggleAI()">✦ AYNIDDIN AI</button>
+
+<div id="aiChat">
+  <h3>✦ AYNIDDIN AI</h3>
+  <p>Welcome! How can I help you?</p>
+  <div id="aiMessages">
+    <p>AI: Hello! Welcome to AYNIDDIN LABS.</p>
+  </div>
+  <input id="aiInput" placeholder="Write a message...">
+  <button id="aiSend" onclick="sendAI()">Send</button>
+  <button onclick="toggleAI()">Close</button>
+</div>
+
+<script>
+function toggleAI() {
+  const chat = document.getElementById("aiChat");
+  chat.style.display =
+    chat.style.display === "block" ? "none" : "block";
+}
+
+function sendAI() {
+  const input = document.getElementById("aiInput");
+  const messages = document.getElementById("aiMessages");
+
+  if (!input.value.trim()) return;
+
+  messages.innerHTML +=
+    "<p><b>You:</b> " + input.value.replace(/</g,"&lt;") + "</p>";
+
+  messages.innerHTML +=
+    "<p><b>AYNIDDIN AI:</b> Thank you! Our AI assistant is being developed.</p>";
+
+  input.value = "";
+  messages.scrollTop = messages.scrollHeight;
+}
+</script>
 </body>
 </html>
